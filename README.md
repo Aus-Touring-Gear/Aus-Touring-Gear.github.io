@@ -1,16 +1,22 @@
-## Hi there 👋
+# Aus Touring Gear
 
-<!--
-**Aus-Touring-Gear/Aus-Touring-Gear** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Static GitHub Pages site for [https://aus-touring-gear.github.io/](https://aus-touring-gear.github.io/).
 
-Here are some ideas to get you started:
+Practical buying and comparison advice for Australian caravan, camper trailer and 4WD touring gear.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Local preview
+
+```bash
+python3 -m http.server 8080
+```
+
+Then open `http://localhost:8080/`.
+
+## GitHub Pages
+
+This repository is intended to be served from the `main` branch root. The empty `.nojekyll` file disables Jekyll processing.
+
+- Homepage: `/index.html`
+- Articles: `/articles/`
+- Sitemap: `/sitemap.xml`
+- Robots: `/robots.txt`
