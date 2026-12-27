@@ -2,7 +2,7 @@
 
 Static GitHub Pages site for [https://aus-touring-gear.github.io/](https://aus-touring-gear.github.io/).
 
-Practical buying and comparison advice for Australian caravan, camper trailer and 4WD touring gear.
+Practical buying and comparison advice for Australian caravan, camper trailer and 4WD touring gear, including fridges, power stations, awnings and storage.
 
 ## Local preview
 
